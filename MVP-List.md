@@ -12,4 +12,4 @@
 
 ## Bonus features
 1. Tags 
-2. AWS 
+2. Rich text editor
