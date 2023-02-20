@@ -14,5 +14,5 @@
 
 ## Bonus Features 
 * Favorites tag : as a logged in user, I want to be able to assign a favorites tag to my notes, notebooks and to do lists. If I assign something with a favorites tag, I want to be able to see those notes on my page when I first log in. 
-* AWS Upload: as a logged in user, I want to be able to upload media to my notes or to do lists. 
+* rich text editor: as a logged in user, I want to be able to use a rich text editor to edit my notes. 
 
